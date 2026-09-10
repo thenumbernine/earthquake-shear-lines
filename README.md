@@ -1,6 +1,8 @@
 [![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
 [![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
+### [Earthquakes Aligning Along Geodesics Facebook Page](https://web.facebook.com/earthquakes.aligning.along.geodesics)
+
 # Earthquake Geodesic Visualizer
 
 Select a quake and it will show you all geodesics through it and any two other quakes found within some window of time,
